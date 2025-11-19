@@ -1,1 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Revista Spider-Man</title>
+</head>
+<body>
+    <!-- Encabezado principal de la revista -->
+    <header>
+        <h1>Revista</h1>
+        <!-- Menú de navegación -->
+        <nav>
+            <ul>
+                <li><a href="#">Fans</a></li>
+                <li><a href="#">Episodio</a></li>
+                <li><a href="#">Noticias</a></li>
+            </ul>
+        </nav>
+    </header>
 
+    <!-- Contenido principal -->
+    <main>
+        <article>
+            <header>
+                <h2><strong>Spider-Man</strong></h2>
+            </header>
+            
+            <p>
+                Las películas de Spider-Man se pueden agrupar principalmente en tres sagas:<br> 
+                la trilogía original de Tobey Maguire, la saga de películas de The Amazing Spider-Man<br>
+                con Andrew Garfield, y las películas del Universo Cinematográfico de Marvel (UCM) protagonizadas<br>
+                por Tom Holland. También existen películas animadas como Spider-Man: Un nuevo universo y películas<br>
+                relacionadas dentro del Universo Spider-Man de Sony, como las de Venom.
+            </p>
+            
+            <!-- Imagen con semántica correcta -->
+            <figure>
+                <img src="spiderman.jpeg" alt="Spider-Man">
+            </figure>
+
+            <!-- Pie del artículo -->
+            <footer>
+                <a href="https://www.youtube.com/watch?v=SkmRT3M4Vx4" target="_blank">Ver video en YouTube</a>
+            </footer>
+        </article>
+    </main>
+</body>
+</html>
